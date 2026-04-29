@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan MR | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Pavan MR</h1>
+    <p>Robot System Integration | Automation | IoT</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a skilled technician specializing in Robot System Integration, 
+        CCTV systems, Fire Alarm Systems, and Industrial Automation. 
+        I have participated in IndiaSkills competitions and continuously 
+        improve my technical expertise.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Fire Alarm Control System</h3>
+        <p>Integrated multi-sensor detectors with relay feedback system.</p>
+    </div>
+
+    <div class="card">
+        <h3>IP Camera Network Setup</h3>
+        <p>Configured NVR, PoE switch, and remote monitoring system.</p>
+    </div>
+
+    <div class="card">
+        <h3>Automation Control Panel</h3>
+        <p>Designed industrial control panel using relays and PLC concepts.</p>
+    </div>
+
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Robot System Integration</li>
+        <li>Fire Alarm Systems</li>
+        <li>CCTV & Surveillance</li>
+        <li>Networking & IP Devices</li>
+        <li>Electrical Panel Design</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: yourmail@gmail.com</p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 Pavan MR</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
